@@ -1,0 +1,7 @@
+# Python
+/kivVenv
+/venv
+/.kivVenv
+/.venv
+/build
+/dist

@@ -1,0 +1,15 @@
+<MainBoxLayout>:
+    orientation: 'vertical'
+    spacing: 20
+    padding: 100
+    
+    TextInput:
+        id: input1
+        size_hint_y: None
+        height: 100
+    
+    Button:
+        text: 'Submit'
+        size_hint_y: None
+        font_size: 32
+        on_release: root.GetScreenshot()
